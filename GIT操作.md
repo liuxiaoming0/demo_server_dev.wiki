@@ -1,5 +1,5 @@
 ## 配置账户
-git config --global user.name "liuxiaoming0"
+git config --global user.name "liuxiaoming0" <br>
 git config --global user.email "982609580@qq.com"
 vim ~/.gitconfig
 git config --global color.ui auto
