@@ -14,7 +14,6 @@ ssh -T git@github.com建立连接
 ````
 **本地私钥加密密码，github公钥解密密码**
 
-## 操作
 ### 新建项目
 github新建项目，本地新分支提交代码
 ````
@@ -83,6 +82,8 @@ git checkout -b fix-A origin/fix-A
 git checkout fix-A; git pull origin fix-A
 ````
 
+### 关闭issue
+在提交时，增加fix #33; close #33;
 ***
 
 ### 资料
@@ -92,7 +93,6 @@ https://git-scm.com/book/zh/v2 <br>
 树形结构，联系各种命令行 <br>
 https://learngitbranching.js.org/?locale=zh_CN <br>
 <br>
-
 
 ***
 
