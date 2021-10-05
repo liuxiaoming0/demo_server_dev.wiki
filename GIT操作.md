@@ -13,4 +13,10 @@ ssh -T git@github.com建立连接 <br>
 
 ## 操作
 git clone git@github.com:liuxiaoming0/demo_server_dev.git <br>
+git checkout -b test_git
+git status
+git add test.cpp
+git commit -m "test"
+git push --set-upstream origin test_git // 创建远程分支 <br>
+
 
