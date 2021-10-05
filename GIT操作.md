@@ -34,6 +34,7 @@ github新建项目，本地新分支提交代码
 * git log --pretty-short;
 * git log README.md
 * git log -p README.md // 详情
+* git log --graph
 
   `git diff 显示工作区与暂存区或HEAD最新分支差别`
 
@@ -45,6 +46,17 @@ github新建项目，本地新分支提交代码
 * git remote add origin git@github.com:liuxiaoming0/demo_git.git
 * github创建工程，生成URL链接
 * git push -u origin master
+
+   `合并分支`
+* git branch feature-A // 新建分支
+* git checkout feature-A // 切换分支
+* git push --set-upstream origin feature-A // 创建远端分支并推送
+* git checkout master 
+* git merge --no-ff feature-A // feature-A 合并到master分支
+* git push
+
+
+
 
 
 
