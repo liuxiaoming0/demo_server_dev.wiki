@@ -1,4 +1,4 @@
-##配置账户
+## 配置账户
 git config --global user.name "liuxiaoming0"
 git config --global user.email "982609580@qq.com"
 vim ~/.gitconfig
