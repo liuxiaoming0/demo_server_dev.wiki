@@ -65,6 +65,11 @@ github新建项目，本地新分支提交代码
 * git commit --amend // 修改上次日志
 * git log; git rebase -i HEAD~2; git log; // 合并两次提交，通过git log 查看效果
 
+### 远程操作
+* git checkout -b fix-A origin/fix-A
+* git checkout fix-A; git pull origin fix-A
+
+
 
 
 
