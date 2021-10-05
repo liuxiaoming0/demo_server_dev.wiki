@@ -41,6 +41,11 @@ github新建项目，本地新分支提交代码
 * git reset README.md // 撤销添加到暂存区的文件
 * git diff HEAD // 一般在commit前确认修改点
 
+   `提交到GitHub`
+* git remote add origin git@github.com:liuxiaoming0/demo_git.git
+* github创建工程，生成URL链接
+* git push -u origin master
+
 
 
 
