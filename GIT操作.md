@@ -28,13 +28,15 @@ github新建项目，本地新分支提交代码
 * git status; git add README.md;
 * git commit; // vim 编辑器输入提交内容，如果为空放弃提交到本地暂存区
 
- `git log 显示提交记录`
+   `git log 显示提交记录`
+
 * git log; 
 * git log --pretty-short;
 * git log README.md
 * git log -p README.md // 详情
 
   `git diff 显示工作区与暂存区或HEAD最新分支差别`
+
 * git add README.md; git diff; // 没有git add的详情
 * git reset README.md // 撤销添加到暂存区的文件
 * git diff HEAD // 一般在commit前确认修改点
