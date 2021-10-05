@@ -32,6 +32,7 @@ github新建项目，本地新分支提交代码
 
 * git log; 
 * git log --pretty-short;
+* git log --pretty=oneline
 * git log README.md
 * git log -p README.md // 详情
 * git log --graph
@@ -47,13 +48,25 @@ github新建项目，本地新分支提交代码
 * github创建工程，生成URL链接
 * git push -u origin master
 
-   `合并分支`
+### 合并分支
 * git branch feature-A // 新建分支
 * git checkout feature-A // 切换分支
 * git push --set-upstream origin feature-A // 创建远端分支并推送
 * git checkout master 
 * git merge --no-ff feature-A // feature-A 合并到master分支
 * git push
+
+### 更改提交
+* git reflog  // 展示全部分支的操作记录，找到index（大于4位即可），包含reset这些
+* git log // 只展示当前及master分支的commit记录
+* git checkout master; git reset --hard [index];git checkout -b fix-A;  // 退回master的历史节点，并s生成新分支；在新分支do somethings
+* git checkout master；git pull； // 最新的HEAD（不回切到最新的HEAD，会有很严重后果！）
+* git merge --no-ff fix-A；git push
+* git commit --amend // 修改上次日志
+* git log; git rebase -i HEAD~2; git log; // 合并两次提交，通过git log 查看效果
+
+
+
 
 
 
