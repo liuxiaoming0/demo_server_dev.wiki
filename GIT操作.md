@@ -81,6 +81,12 @@ https://learngitbranching.js.org/?locale=zh_CN <br>
 <br>
 
 
+***
+
+### 快捷键
+**1. github的仓库页面，t键全局搜索** <br>
+2.
+
 
 
 
