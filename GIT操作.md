@@ -96,7 +96,7 @@ cd libevent
 git remote add upstream https://github.com/libevent/libevent.git   // upstream 为原仓库的标识符
 git fetch upstream
 git remote -v 
-git merge upstream/master  --allow-unrelated-histories // 合并到master分支
+git checkout master; git merge upstream/master  --allow-unrelated-histories // 合并到master分支
 ````
 
 ### 关闭issue
