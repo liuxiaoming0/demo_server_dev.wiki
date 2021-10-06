@@ -137,14 +137,14 @@ https://learngitbranching.js.org/?locale=zh_CN <br>
 ### 快捷键&技巧
 1. github的仓库页面，t键全局搜索 <br>
 2. github.com/liuxiaoming0/demo_server_dev/compare  // 显示差异 <br>
-3. pull requests功能，显示差异
-   https://github.com/raw/liuxiaoming0/demo_server_dev/pull/1.diff
-   https://github.com/raw/liuxiaoming0/demo_server_dev/pull/1.patch **（邮件的格式）**
-   对于正在开发中的pull request 添加[WIP]。work in progress
-4. 表情输入以:自动补全，输入英文模糊查找
-5. https://pages.github.com/ // 静态托管HTML
-   https://jobs.github.com/
-   https://developer.github.com/
+3. pull requests功能，显示差异<br>
+   https://github.com/raw/liuxiaoming0/demo_server_dev/pull/1.diff <br>
+   https://github.com/raw/liuxiaoming0/demo_server_dev/pull/1.patch **（邮件的格式）** <br>
+   对于正在开发中的pull request 添加[WIP]。work in progress <br>
+4. 表情输入以:自动补全，输入英文模糊查找<br>
+5. https://pages.github.com/ // 静态托管HTML<br>
+   https://jobs.github.com/<br>
+   https://developer.github.com/<br>
 6. 
 
 
