@@ -82,6 +82,17 @@ git checkout -b fix-A origin/fix-A
 git checkout fix-A; git pull origin fix-A
 ````
 
+### Fork的使用
+github上他人项目，clone下来是没有pull权限的，需要fork复制项目到自己的仓库中
+````
+fork项目 // 可以执行compare或 Fetch Upstream
+git clone git@github.com:liuxiaoming0/libevent.git
+cd libevent
+git remote add upstream https://github.com/libevent/libevent.git   // upstream 为原仓库的标识符
+git fetch upstream  // 本地自动创建并切换到upstream/master分支
+git merge upstream/master  // 合并到master分支
+````
+
 ### 关闭issue
 在提交时，增加fix #33; close #33;
 ***
@@ -97,8 +108,17 @@ https://learngitbranching.js.org/?locale=zh_CN <br>
 ***
 
 ### 快捷键&技巧
-**1. github的仓库页面，t键全局搜索** <br>
-2.github.com/liuxiaoming0/demo_server_dev/compare  // 显示差异
+1. github的仓库页面，t键全局搜索 <br>
+2. github.com/liuxiaoming0/demo_server_dev/compare  // 显示差异 <br>
+3. pull requests功能，显示差异
+   https://github.com/raw/liuxiaoming0/demo_server_dev/pull/1.diff
+   https://github.com/raw/liuxiaoming0/demo_server_dev/pull/1.patch **（邮件的格式）**
+   对于正在开发中的pull request 添加[WIP]。work in progress
+4. 表情输入以:自动补全，输入英文模糊查找
+5. https://pages.github.com/ // 静态托管HTML
+   https://jobs.github.com/
+   https://developer.github.com/
+6. 
 
 
 
