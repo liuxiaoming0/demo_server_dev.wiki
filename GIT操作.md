@@ -99,6 +99,23 @@ git remote -v
 git checkout master; git merge upstream/master  --allow-unrelated-histories // 合并到master分支
 ````
 
+### 采纳pull request步骤
+````
+git clone https://github.com/libevent/libevent.git
+git remote add liuxiaoming0 git@github.com:liuxiaoming0/libevent.git
+git checkout -b liuxiaoming0_test
+git remote -v 
+git merge liuxiaoming0/master
+测试当前分支功能
+git branch -d liuxiaoming0_test
+方法一：页面操作自动合并，Merge pull request 
+方法二：手动合并
+git checkout gh-pages
+git merge liuxiaoming0/master
+git diff origin/gh-pages
+git push
+````
+
 ### 关闭issue
 在提交时，增加fix #33; close #33;
 ***
