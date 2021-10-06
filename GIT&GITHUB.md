@@ -14,7 +14,7 @@ ssh -T git@github.com建立连接
 ````
 **本地私钥加密密码，github公钥解密密码**
 
-### 新建项目
+## 新建项目
 github新建项目，本地新分支提交代码
 ````
 git clone git@github.com:liuxiaoming0/demo_server_dev.git 
@@ -55,7 +55,7 @@ github创建工程，生成URL链接
 git push -u origin master
 ````
 
-### 合并分支
+## 合并分支
 ````
 git branch feature-A // 新建分支
 git checkout feature-A // 切换分支
@@ -65,7 +65,7 @@ git merge --no-ff feature-A // feature-A 合并到master分支
 git push
 ````
 
-### 更改提交
+## 更改提交
 ````
 git reflog  // 展示全部分支的操作记录，找到index（大于4位即可），包含reset这些
 git log // 只展示当前及master分支的commit记录
@@ -76,18 +76,18 @@ git commit --amend // 修改上次日志
 git log; git rebase -i HEAD~2; git log; // 合并两次提交，通过git log 查看效果
 ````
 
-### 远程操作
+## 远程操作
 ````
 git checkout -b fix-A origin/fix-A
 git checkout fix-A; git pull origin fix-A
 ````
 
-### 删除分支
+## 删除分支
 ````
 git banch -d local_branch_name
 ````
 
-### 修改他人代码-Fork
+## 修改他人代码-Fork
 github上他人项目，clone下来是没有pull权限的，需要fork复制项目到自己的仓库中
 ````
 fork项目 // 可以执行compare或 Fetch Upstream
@@ -99,7 +99,7 @@ git remote -v
 git checkout master; git merge upstream/master  --allow-unrelated-histories // 合并到master分支
 ````
 
-### 采纳pull request步骤
+## 采纳pull request步骤
 ````
 git clone https://github.com/libevent/libevent.git
 git remote add liuxiaoming0 git@github.com:liuxiaoming0/libevent.git
@@ -116,15 +116,15 @@ git diff origin/gh-pages
 git push
 ````
 
-### 关闭issue
+## 关闭issue
 在提交时，增加fix #33; close #33;
 
-### 搭建的网站&gh-pages展示？
+## 搭建的网站&gh-pages展示？
 https://liuxiaoming0.github.io/
 
 ***
 
-### 资料
+## 资料
 一本书，介绍各种命令<br>
 https://git-scm.com/book/zh/v2 <br>
 <br>
@@ -134,7 +134,7 @@ https://learngitbranching.js.org/?locale=zh_CN <br>
 
 ***
 
-### 快捷键&技巧
+## 快捷键&技巧
 1. github的仓库页面，t键全局搜索 <br>
 2. github.com/liuxiaoming0/demo_server_dev/compare  // 显示差异 <br>
 3. pull requests功能，显示差异<br>
@@ -145,7 +145,16 @@ https://learngitbranching.js.org/?locale=zh_CN <br>
 5. https://pages.github.com/ // 静态托管HTML<br>
    https://jobs.github.com/<br>
    https://developer.github.com/<br>
-6. 
+6. 可能用到的工具 <br>
+   * hub，简化github命令
+   * Travis CI， 持续集成
+   * Coveralls，代码覆盖率
+   * Gemnasuim，通知依赖包升级
+   * Code Climate， 收费检测代码质量
+   * Jenkins，持续集成
+   * github flow ？
+
+
 
 
 
