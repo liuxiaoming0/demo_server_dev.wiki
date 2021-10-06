@@ -82,15 +82,21 @@ git checkout -b fix-A origin/fix-A
 git checkout fix-A; git pull origin fix-A
 ````
 
-### Fork的使用
+### 删除分支
+````
+git banch -d local_branch_name
+````
+
+### 修改他人代码-Fork
 github上他人项目，clone下来是没有pull权限的，需要fork复制项目到自己的仓库中
 ````
 fork项目 // 可以执行compare或 Fetch Upstream
 git clone git@github.com:liuxiaoming0/libevent.git
 cd libevent
 git remote add upstream https://github.com/libevent/libevent.git   // upstream 为原仓库的标识符
-git fetch upstream  // 本地自动创建并切换到upstream/master分支
-git merge upstream/master  // 合并到master分支
+git fetch upstream
+git remote -v 
+git merge upstream/master  --allow-unrelated-histories // 合并到master分支
 ````
 
 ### 关闭issue
