@@ -154,7 +154,8 @@ https://learngitbranching.js.org/?locale=zh_CN <br>
    * Jenkins，持续集成
    * github flow ？
 
-
+## Q&A
+* 开启2个IDE同时操作，文件被锁住。gcc gc 清楚正在提交中的缓存
 
 
 
